@@ -1,0 +1,28 @@
+.hero {
+  height: 300px;
+  background: local;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+h1{
+  font-weight: 100px;
+}
+.card img {
+  height: 200px;
+  object-fit: cover;
+}
+.tab-content img{
+  height: 700px;
+  width: 1600px;
+}
+
+.nav-link {
+  color: white;
+}
+
+
+.nav-link.active {
+  font-weight: bold;
+  border-bottom: 2px solid white;
+}

@@ -1,0 +1,25 @@
+body{
+    background-color: pink;
+    margin: auto;
+    padding: 30px;
+}
+.info h2{
+    color: rgb(84, 94, 231);
+    text-align: center;
+}
+.image-text-container{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+
+}
+.info p{
+    padding: 30px;
+    margin-left: 0px;
+    flex: 1;
+}
+.image img{
+    height: 500px;
+    width: 500px;
+    object-fit: cover;
+}
